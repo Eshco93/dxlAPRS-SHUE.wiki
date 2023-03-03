@@ -1,0 +1,1 @@
+This extension for the dxlAPRS software toolchain allows uploading of radiosonde telemetry data to SondeHub.
